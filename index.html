@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Rivalle Express – Entregas rápidas para todo o Brasil</title>
+<meta name="claude:search" content="Site institucional da Rivalle Express Entregas Rápidas, empresa de entregas expressas sediada em Diadema, SP, com mais de 10 anos de mercado, que atende todo o território nacional. Mostra serviços, regiões atendidas, como pedir uma coleta e um formulário de orçamento que abre o WhatsApp. Visual limpo em azul-marinho com detalhes em amarelo e vermelho. Também conhecido como site de motoboy, courier ou transportadora local.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#F6F7F9; --surface:#FFFFFF; --ink:#0E1A2B; --muted:#55606F; --line:#D9DEE5;
+  --signal:#F2B705; --route:#E8412C; --on-ink:#F6F7F9; --hero:#0E1A2B;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){color-scheme:dark;--bg:#0A121E;--surface:#111C2C;--ink:#EEF1F5;--muted:#9AA6B6;--line:#243247;--on-ink:#EEF1F5;--hero:#0A121E}
+}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0A121E;--surface:#111C2C;--ink:#EEF1F5;--muted:#9AA6B6;--line:#243247;--on-ink:#EEF1F5;--hero:#0A121E}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Archivo',system-ui,sans-serif;font-size:17px;line-height:1.55}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.logo{font-weight:900;font-stretch:112%;font-size:22px;letter-spacing:-.02em;text-decoration:none}
+.logo span{color:var(--route)}
+nav a{margin-left:22px;text-decoration:none;font-weight:600;font-size:15px;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{padding:40px 0 72px}
+h1{font-size:clamp(40px,7.2vw,84px);line-height:.98;font-weight:900;font-stretch:75%;letter-spacing:-.025em;margin:0 0 22px;max-width:14ch}
+.lead{font-size:20px;max-width:46ch;color:var(--muted);margin:0 0 30px}
+.btn{display:inline-block;background:var(--signal);color:#1a1400;font-weight:800;padding:15px 26px;border-radius:6px;text-decoration:none;border:0;font:inherit;font-weight:800;cursor:pointer}
+.btn:hover{filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:10px;padding:13px 24px}
+.route{margin-top:48px;width:100%;height:auto;display:block}
+.route .path{stroke:var(--route);stroke-width:4;fill:none;stroke-dasharray:3 12;stroke-linecap:round}
+.route text{fill:var(--ink);font-family:'Archivo',sans-serif;font-weight:700;font-size:15px}
+.route .pin{fill:var(--ink)}
+.route .dot{fill:var(--signal);stroke:var(--ink);stroke-width:3}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,42px);font-weight:800;font-stretch:85%;letter-spacing:-.02em;line-height:1.05;margin:0 0 28px;max-width:20ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.svc{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--signal);padding:24px;border-radius:4px}
+.svc h3{margin:0 0 8px;font-size:20px;font-weight:800}
+.svc p{margin:0;color:var(--muted)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;counter-reset:s}
+.steps li{counter-increment:s;padding-top:18px;border-top:4px solid var(--route)}
+.steps li::before{content:counter(s);font-weight:900;font-size:34px;font-stretch:75%;display:block;margin-bottom:4px}
+.steps b{display:block;font-size:19px}
+.steps span{color:var(--muted)}
+.areas{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.areas li{border:1px solid var(--line);background:var(--surface);padding:8px 16px;border-radius:999px;font-weight:600}
+.areas li.home{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media(max-width:760px){.contact{grid-template-columns:1fr}nav a:not(.keep){display:none}.btn.ghost{margin:10px 0 0}}
+label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin-bottom:16px}
+textarea{min-height:96px;resize:vertical}
+footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+@media (prefers-reduced-motion:reduce){.route .dot animateMotion{display:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="#inicio">Rivalle<span>Express</span></a>
+    <nav><a href="#servicos">Serviços</a><a href="#como">Como pedir</a><a href="#regiao">Região</a><a class="keep" href="#contato">Orçamento</a></nav>
+  </header>
+
+  <div class="hero" id="inicio">
+    <h1>Entrega rápida para todo o Brasil.</h1>
+    <p class="lead">Coleta e entrega de documentos, encomendas, máquinas e cargas maiores, com caminhão, para empresas. Na Grande São Paulo, no mesmo dia. Para o resto do Brasil, a gente combina o prazo. Há mais de 10 anos no mercado.</p>
+    <a class="btn" href="#contato">Pedir orçamento</a><a class="btn ghost" href="#como">Ver como funciona</a>
+
+    <svg class="route" viewBox="0 0 1000 150" role="img" aria-label="Rota entre o ponto de coleta e o ponto de entrega">
+      <path id="r" class="path" d="M40 100 C 220 10, 330 150, 500 80 S 800 20, 960 90"/>
+      <circle class="pin" cx="40" cy="100" r="9"/><circle class="pin" cx="960" cy="90" r="9"/>
+      <text x="28" y="132">Coleta</text><text x="905" y="122">Entrega</text>
+      <circle class="dot" r="9"><animateMotion dur="7s" repeatCount="1" fill="freeze" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#r"/></animateMotion></circle>
+    </svg>
+  </div>
+
+  <section id="servicos">
+    <h2>O que a Rivalle entrega</h2>
+    <div class="grid">
+      <div class="svc"><h3>Entrega expressa</h3><p>Pedido hoje, entrega hoje. Para o que não pode esperar.</p></div>
+      
+      <div class="svc"><h3>Documentos e pequenas cargas</h3><p>Contratos, notas, peças e encomendas, com protocolo de entrega.</p></div>
+      <div class="svc"><h3>Fretes com caminhão</h3><p>Cargas maiores com VUC, 3/4 e toco, para volumes que não cabem em carro ou moto.</p></div>
+      <div class="svc"><h3>Cargas de médio porte</h3><p>Máquinas e equipamentos industriais, com coleta e entrega no mesmo dia.</p></div>
+    </div>
+  </section>
+
+  <section id="como">
+    <h2>Do pedido ao protocolo em três passos</h2>
+    <ol class="steps">
+      <li><b>Você envia o pedido</b><span>Endereço de coleta, de entrega e o que será levado, com o tamanho da carga.</span></li>
+      <li><b>A gente coleta</b><span>Um entregador ou motorista vai até você e confirma a retirada.</span></li>
+      <li><b>Entregue e confirmado</b><span>Você recebe o aviso da entrega assim que ela termina.</span></li>
+    </ol>
+  </section>
+
+  <section id="regiao">
+    <h2>Onde a gente atende</h2>
+    <ul class="areas">
+      <li class="home">Todo o território nacional</li><li>Sede em Diadema, SP</li>
+    </ul>
+    <h3 style="margin:28px 0 12px;font-size:20px;font-weight:800">Entrega no mesmo dia na Grande São Paulo</h3>
+    <ul class="areas">
+      <li>Diadema</li><li>ABC Paulista</li><li>São Paulo capital</li><li>Guarulhos</li><li>Osasco</li>
+    </ul>
+    <p class="note">Fora da Grande São Paulo, o prazo é combinado no orçamento.</p>
+  </section>
+
+  <section id="contato">
+    <div class="contact">
+      <div>
+        <h2>Peça um orçamento</h2>
+        <p class="lead" style="font-size:18px">Conte o que precisa levar e para onde. Respondemos pelo WhatsApp.</p>
+        <p>Telefone e WhatsApp: <a href="tel:+5511986593402">(11) 98659-3402</a><br>E-mail: <a href="mailto:aarivalleexpress@gmail.com">aarivalleexpress@gmail.com</a></p>
+      </div>
+      <div>
+        <label for="nome">Seu nome ou empresa</label><input id="nome" autocomplete="organization">
+        <label for="tipo">Tipo de serviço</label>
+        <select id="tipo"><option>Entrega expressa</option><option>Documentos e pequenas cargas</option><option>Frete com caminhão</option><option>Carga de médio porte</option></select>
+        <label for="msg">Coleta, entrega e o que será levado</label><textarea id="msg"></textarea>
+        <button class="btn" type="button" id="enviar">Enviar pelo WhatsApp</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>Rivalle Express Entregas Rápidas Ltda · Há mais de 10 anos no mercado<br>R. Álvares Cabral, 1341, Diadema, SP · <a href="tel:+5511986593402">(11) 98659-3402</a> · <a href="mailto:aarivalleexpress@gmail.com">aarivalleexpress@gmail.com</a></footer>
+</div>
+<script>
+// Troque pelo número real, com DDI e DDD, só dígitos (ex.: 5511999999999)
+var WHATSAPP = "5511986593402";
+document.getElementById("enviar").addEventListener("click", function(){
+  var n = document.getElementById("nome").value.trim();
+  var t = document.getElementById("tipo").value;
+  var m = document.getElementById("msg").value.trim();
+  var texto = "Olá, Rivalle! Quero um orçamento.\nNome/empresa: " + n + "\nServiço: " + t + "\nDetalhes: " + m;
+  window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(texto), "_blank", "noopener");
+});
+</script>
+</body>
+</html>
